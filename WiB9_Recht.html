@@ -701,6 +701,12 @@ textarea.field { min-height: 130px; resize: vertical; line-height: 1.5; }
 .treff2 .bigtap { width: calc(100% - 28px); margin: 12px 14px 8px; min-height: 60px; font-size: 22px; }
 .treff2 .bigtap[disabled] { opacity: .45; cursor: not-allowed; box-shadow: none; }
 .treff2 .tnote { margin: 0 14px 12px; font-size: 14px; }
+/* NAMEFELD: Eingabefelder im gelben Kasten (Treffpunkt, Partner- und Gruppenarbeit) haben immer hellen Grund und dunkle Schrift, auch im dunklen Modus */
+.vorab input, .vorab select, .vorab textarea, .treff2 input, .treff2 .tpin { background: #fff; color: #1d1d1d; -webkit-text-fill-color: #1d1d1d; caret-color: #1d1d1d; border: 2px solid #8a5a00; }
+.vorab input::placeholder, .treff2 input::placeholder { color: #6b5a3a; -webkit-text-fill-color: #6b5a3a; opacity: 1; }
+.vorab input:focus, .treff2 input:focus { border-color: #d9480f; outline: 3px solid #1d1d1d; outline-offset: 1px; }
+.vorab input:disabled, .treff2 input:disabled { background: #f1ecdc; color: #4a4030; -webkit-text-fill-color: #4a4030; opacity: 1; }
+.treff2 .tnote, .treff2 .muted, .vorab .tnote { color: #5b4300; }
 @media (max-width: 560px) { .sbanner > div:not(.tag) { flex: 1 1 0; min-width: 0; } }
 .savebar { margin: 8px 0 10px; padding: 5px 12px; flex-wrap: nowrap; }
 .savebar > span:not(.acts) { flex: 1 1 auto; min-width: 0; }
